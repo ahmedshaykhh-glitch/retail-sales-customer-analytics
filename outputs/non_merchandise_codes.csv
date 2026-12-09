@@ -1,0 +1,16 @@
+﻿stock_code,description,revenue_gbp,units,orders
+DOT,DOTCOM POSTAGE,206248.77,706,706
+POST,POSTAGE,78101.88,3150,1126
+M,Manual,77750.27,6984,289
+AMAZONFEE,AMAZON FEE,13761.09,2,2
+B,Adjust bad debt,11062.06,1,1
+C2,CARRIAGE,7051.0,142,141
+gift_0001_30,Dotcomgiftshop Gift Voucher £30.00,175.53,7,7
+gift_0001_50,Dotcomgiftshop Gift Voucher £50.00,167.56,4,4
+gift_0001_20,Dotcomgiftshop Gift Voucher £20.00,167.05,10,9
+BANK CHARGES,Bank Charges,165.0,12,11
+DCGSSBOY,BOYS PARTY BAG,150.55,47,11
+DCGSSGIRL,GIRLS PARTY BAG,144.43,47,13
+gift_0001_40,Dotcomgiftshop Gift Voucher £40.00,100.7,3,3
+gift_0001_10,Dotcomgiftshop Gift Voucher £10.00,74.97,9,8
+S,SAMPLES,63.05,2,2

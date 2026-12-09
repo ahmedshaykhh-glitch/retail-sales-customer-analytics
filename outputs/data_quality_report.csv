@@ -1,0 +1,13 @@
+﻿metric,count
+Rows loaded,541909
+Exact duplicate rows,5268
+Missing invoice numbers,0
+Missing stock codes,0
+Missing descriptions,1454
+Missing/invalid invoice dates,0
+Missing/invalid quantities,0
+Missing/invalid unit prices,0
+Missing customer IDs,135080
+Cancellation invoice rows,9288
+Rows with zero/negative quantity,10624
+Rows with zero/negative unit price,2517

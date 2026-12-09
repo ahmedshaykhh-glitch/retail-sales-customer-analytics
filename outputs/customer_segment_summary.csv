@@ -1,0 +1,6 @@
+﻿segment,customers,net_revenue_gbp,avg_orders,avg_recency_days,pct_of_customers,pct_of_net_revenue
+Champions,822,5281921.36,12.36,11.49,19.03,63.7
+Lapsed / at risk,1621,935497.14,1.65,194.66,37.53,11.28
+"Loyal, not recent",292,828107.52,7.3,76.96,6.76,9.99
+Recent buyers,906,749310.92,2.4,16.01,20.98,9.04
+Needs attention,678,496911.62,2.0,50.86,15.7,5.99

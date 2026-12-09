@@ -1,0 +1,12 @@
+# Raw dataset: download from UCI instead of committing it
+Online Retail.xlsx
+Online Retail.csv
+online_retail.xlsx
+online_retail.csv
+
+# Generated database and the large cleaned export
+retail_analytics.db
+outputs/cleaned_retail_data.csv
+
+.ipynb_checkpoints/
+__pycache__/
